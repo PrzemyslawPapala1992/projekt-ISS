@@ -134,7 +134,7 @@ Etapy odpowiadają planowi z zasad zaliczenia. Terminy uzupełnić po pierwszym 
 - [x] `src/eksperymenty.py`: uruchamia E1–E5 i zapisuje wykresy oraz tabele do `wyniki/`.
 - [x] `src/testy.py`: 9 testów, m.in. 63,2% wartości ustalonej po czasie T0 + T i zgodność okresu drgań w symulacji z zapasem wzmocnienia.
 - [ ] Przejrzeć kod we dwóch (każdy czyta moduły, których nie pisał).
-- [ ] Ustalić, czy zostajemy przy nasyceniu u w zakresie [0, 1] (patrz README, uwaga do interpretacji).
+- [x] Nasycenie sterowania: zostajemy przy u w zakresie [0, 1], czyli dwukrotnym zapasie ponad wartość ustaloną 0,5. Opisać w raporcie jako założenie realistycznego elementu wykonawczego.
 - [ ] Pokazać prototyp i pierwsze wyniki prowadzącej.
 - **Rezultat:** działający kod i pierwsze wykresy (zrobione, wyniki w README).
 

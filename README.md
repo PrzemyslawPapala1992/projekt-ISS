@@ -45,4 +45,4 @@ Symulacja jest wektorowa: `symuluj` przyjmuje wektory nastaw i liczy całą popu
 - **E4:** IAE, ITAE i ITAE z karami dają prawie te same nastawy. ISE daje regulator bardziej agresywny i słabiej tłumiony.
 - **E5:** 10 uruchomień z różnymi ziarnami: rozrzut J to 0,5%, a nastaw 4–8%. Algorytm zbiega w około 10 pokoleniach.
 
-**Uwaga do interpretacji:** przez pierwsze ~10 s sterowanie stoi na nasyceniu u = 1 (dwa razy więcej niż wartość ustalona 0,5). W tej fazie narastanie jest takie samo dla obu regulatorów, a różnice widać dopiero przy dochodzeniu do wartości zadanej. Nasycenie łagodzi też typowe dla ZN duże przeregulowanie.
+**Uwaga do interpretacji:** przez pierwsze ~10 s sterowanie stoi na nasyceniu u = 1 (dwa razy więcej niż wartość ustalona 0,5). W tej fazie narastanie jest takie samo dla obu regulatorów, a różnice widać dopiero przy dochodzeniu do wartości zadanej. Nasycenie łagodzi też typowe dla ZN duże przeregulowanie. Ograniczenie u ≤ 1 jest świadomym założeniem projektu: rzeczywisty element wykonawczy ma skończony zakres.
