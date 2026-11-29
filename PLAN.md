@@ -106,7 +106,7 @@ Etapy odpowiadają planowi z zasad zaliczenia. Terminy uzupełnić po pierwszym 
 ### Etap 1. Temat i literatura (termin: ____)
 
 - [ ] Zgłosić prowadzącej temat 3 i skład pary.
-- [x] Zebrać źródła (9 pozycji w `literatura/bibliografia.bib`, opis w `literatura/notatki.md`):
+- [x] Zebrać źródła (10 pozycji w `literatura/bibliografia.bib`, opis w `literatura/notatki.md`):
   - Ziegler, Nichols (1942), oryginalna praca o strojeniu PID,
   - Åström, Hägglund, książka o regulatorach PID,
   - 2–3 artykuły o strojeniu PID algorytmami genetycznymi,

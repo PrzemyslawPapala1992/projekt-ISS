@@ -1,0 +1,7 @@
+{
+  "name": "raport-pid-ga",
+  "private": true,
+  "description": "Generator raportu (Markdown -> DOCX) w formie pracy inżynierskiej",
+  "scripts": { "build": "node generuj_docx.js" },
+  "dependencies": { "docx": "9.5.1" }
+}

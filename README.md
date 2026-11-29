@@ -15,6 +15,17 @@ python src/eksperymenty.py
 - `python src/eksperymenty.py E1 E3` uruchamia tylko wybrane eksperymenty.
 - `python src/eksperymenty.py --szybko` liczy 20 pokoleń zamiast 60 (do szybkiego sprawdzenia).
 
+## Raport (`raport/`)
+
+Raport z projektu (zgodnie z zasadami zaliczenia): `raport/raport.docx` (oraz `raport/raport.pdf`). Treść jest w `raport/raport.md`, literatura w `literatura/bibliografia.bib`.
+
+```
+cd raport
+npm install                 # raz, instaluje bibliotekę docx
+node generuj_docx.js        # raport.md -> raport.docx
+python rysunki/generuj_rysunki.py   # (z folderu projektu) rysunki do części teoretycznej
+```
+
 ## Moduły (`src/`)
 
 | Plik | Zawartość |
