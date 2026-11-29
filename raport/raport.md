@@ -114,7 +114,7 @@ Tabela: Wyniki eksperymentu E1 {#tab:e1}
 
 GA skrócił czas ustalania o 43% i zmniejszył ITAE o 19% ({tab:e1}, {rys:e1}). Czas narastania jest taki sam, bo przez pierwsze około 10 s oba sterowania są w nasyceniu (u = 1) i obiekt nie może rosnąć szybciej. Różnicę widać przy dochodzeniu do celu: ZN przestrzeliwuje i długo się uspokaja, a GA dochodzi do celu niemal bez przeregulowania. GA wybrał regulator łagodniejszy, przede wszystkim z dwa razy mniejszym K~d~.
 
-Algorytm zbiega szybko ({rys:zbieznosc}): najlepszy osobnik jest lepszy od nastaw ZN już w pierwszym pokoleniu, a po około 6 pokoleniach praktycznie się nie zmienia.
+Algorytm zbiega szybko ({rys:zbieznosc}): w losowej populacji startowej (pokolenie 0) najlepszy osobnik jest jeszcze gorszy od nastaw ZN, ale już w pokoleniu 1 je wyprzedza, a po około 6 pokoleniach praktycznie się nie zmienia.
 
 ![Zbieżność algorytmu genetycznego](../wyniki/e1_zbieznosc.png){#rys:zbieznosc width=13}
 
@@ -144,7 +144,7 @@ Tabela: Wyniki eksperymentu E3 („brak” oznacza, że przebieg nie ustalił si
 
 ![Odpowiedzi dla obiektu nominalnego i obiektów o zmienionych parametrach](../wyniki/e3_odpornosc.png){#rys:e3 width=16}
 
-We wszystkich wariantach GA ma większy zapas wzmocnienia i krótszy czas ustalania ({tab:e3}, {rys:e3}). Przy T mniejszym o 20% regulator ZN jest na granicy stabilności i drga bez końca. Przy opóźnieniu większym o 50% traci stabilność (zapas 0,99), a amplitudę drgań ogranicza tylko nasycenie. GA w tym wariancie pozostaje stabilny, choć drgania gasną wolno.
+We wszystkich wariantach GA ma większy zapas wzmocnienia, a we wszystkich, w których przebieg się ustalił, także krótszy czas ustalania ({tab:e3}, {rys:e3}). Przy T mniejszym o 20% regulator ZN jest na granicy stabilności (zapas 1,01) i jego drgania praktycznie nie gasną w ciągu 150 s. Przy opóźnieniu większym o 50% traci stabilność (zapas 0,99), a amplitudę drgań ogranicza tylko nasycenie. GA w tym wariancie pozostaje stabilny, choć drgania gasną wolno.
 
 ## E4 i E5: funkcja celu i powtarzalność
 
@@ -159,7 +159,7 @@ Tabela: Nastawy z GA dla różnych funkcji celu (E4) {#tab:e4}
 
 Kryteria IAE, ITAE i ITAE z karą dają prawie te same nastawy ({tab:e4}). ISE daje regulator bardziej agresywny, bo kwadrat uchybu najmocniej karze duży błąd na początku przebiegu.
 
-W E5 uruchomiliśmy GA dziesięć razy z różnymi ziarnami. Wartość funkcji celu różniła się o 0,5% (średnio 62,47 ± 0,29), a nastawy o 4-8%. Odpowiedzi skokowe są praktycznie nierozróżnialne, więc wynik jest powtarzalny.
+W E5 uruchomiliśmy GA dziesięć razy z różnymi ziarnami. Wartość funkcji celu różniła się o 0,5% (średnio 62,47 ± 0,29), a odchylenie standardowe nastaw wyniosło 4-8% ich średniej (najszerzej dla K~d~: od 2,95 do 3,72). Odpowiedzi skokowe są praktycznie nierozróżnialne, więc wynik jest powtarzalny.
 
 # Wnioski i ograniczenia
 
@@ -170,7 +170,7 @@ Odpowiedzi na pytania z rozdziału 1:
 3. Funkcja celu decyduje o wyniku: GA poprawia tylko to, co ocenia. Dlatego tłumienie zakłóceń (E2) się nie poprawiło.
 4. Wynik GA jest powtarzalny (rozrzut funkcji celu 0,5%), a strojenie trwa około 3 s.
 
-Ograniczenia: nasycenie u ∈ [0, 1] wyrównuje początek odpowiedzi i zmniejsza różnice w E1; badaliśmy jeden obiekt; nie uwzględniliśmy szumu pomiarowego; wyniki są wyłącznie symulacyjne. Naturalnym rozszerzeniem jest funkcja celu obejmująca jednocześnie skok wartości zadanej i zakłócenie oraz optymalizacja dla kilku wariantów obiektu naraz.
+Badanie ma kilka ograniczeń. Nasycenie u ∈ [0, 1] wyrównuje początek odpowiedzi i zmniejsza różnice w E1. Badaliśmy jeden obiekt i nie uwzględniliśmy szumu pomiarowego. Wyniki są wyłącznie symulacyjne. Naturalnym rozszerzeniem jest funkcja celu obejmująca jednocześnie skok wartości zadanej i zakłócenie oraz optymalizacja dla kilku wariantów obiektu naraz.
 
 #! Bibliografia
 
