@@ -106,13 +106,14 @@ Etapy odpowiadają planowi z zasad zaliczenia. Terminy uzupełnić po pierwszym 
 ### Etap 1. Temat i literatura (termin: ____)
 
 - [ ] Zgłosić prowadzącej temat 3 i skład pary.
-- [ ] Zebrać 5–8 źródeł:
+- [x] Zebrać źródła (9 pozycji w `literatura/bibliografia.bib`, opis w `literatura/notatki.md`):
   - Ziegler, Nichols (1942), oryginalna praca o strojeniu PID,
   - Åström, Hägglund, książka o regulatorach PID,
   - 2–3 artykuły o strojeniu PID algorytmami genetycznymi,
   - książka o algorytmach genetycznych (np. Goldberg),
   - polski podręcznik z listy z wykładu (np. Mazurek, Vogt, Żydanowicz, *Podstawy automatyki*).
-- [ ] Zweryfikować bibliografię skillem `citation-management`.
+- [x] Zweryfikować bibliografię skillem `citation-management` (0 błędów, DOI działają).
+- [ ] Sprawdzić ISBN książek w katalogu biblioteki.
 - **Rezultat:** `literatura/bibliografia.bib` i krótka notatka, co z każdego źródła wynika.
 
 ### Etap 2. Metodologia (termin: ____)
