@@ -34,6 +34,8 @@ $$ G(s) = k·exp(−sT~0~) / (Ts + 1),   k = 2,   T = 20 s,   T~0~ = 4 s $$ {#wz
 
 Stosunek T~0~/T = 0,2 to typowy przypadek, dla którego regulator PID i metoda ZN mają sens. Sygnał sterujący ograniczyliśmy do przedziału u ∈ [0, 1]. W stanie ustalonym dla wartości zadanej r = 1 potrzeba u = 0,5, więc element wykonawczy ma dwukrotny zapas. Jest to świadome założenie: rzeczywisty element wykonawczy ma skończony zakres. Schemat układu pokazano na {rys:schemat}.
 
+Model jest ogólny, a wielkości są bezwymiarowe, ale łatwo go zinterpretować na przykładzie podgrzewacza wody. Sterowanie u to moc grzałki jako ułamek mocy maksymalnej (0-1), a wyjście y to przyrost temperatury wody ponad temperaturę początkową. Jeśli przyjąć, że jednostka wyjścia odpowiada 10°C, to pełna moc grzałki podgrzałaby wodę o 20°C (k = 2), a zadanie regulatora polega na podgrzaniu jej o 10°C (r = 1), na przykład z 25°C do 35°C, i utrzymaniu tej temperatury. Opóźnienie T~0~ = 4 s to czas przepływu wody od grzałki do czujnika temperatury, stała T = 20 s opisuje bezwładność cieplną, a zakłócenie z eksperymentu E2 odpowiada na przykład nagłemu dopływowi zimniejszej wody. Interpretacja jest poglądowa i nie zmienia żadnych obliczeń ani wyników.
+
 ![Schemat układu regulacji](rysunki/schemat_ukladu.png){#rys:schemat width=15}
 
 ## Regulator PID
